@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     class Tk {
         <<tkinter.Tk>>
@@ -35,3 +36,4 @@ classDiagram
 
     Tk <|-- VentanaPorteria : hereda de
     VentanaPorteria "1" *-- "0..*" RegistroIngreso : gestiona en registros
+```
